@@ -22,11 +22,11 @@ export const projectMeta = {
 };
 
 export const demoAccounts = [
-  { vpa: "sairam@demo", name: "Sairam H", role: "Primary Sender (Basement/Offline)", initialBalance: 5000.00, pin: "1111", avatar: "/assets/Sairam.png", roll: "651" },
-  { vpa: "prateek@demo", name: "Prateek S", role: "Merchant / Receiver", initialBalance: 1000.00, pin: "2222", avatar: "/assets/prateek.png", roll: "506" },
-  { vpa: "mahanth@demo", name: "Mahanth H", role: "BLE Mesh Relay #1", initialBalance: 2500.00, pin: "3333", avatar: "/assets/Mahanth.png", roll: "501" },
-  { vpa: "veeresh@demo", name: "Veeresh H", role: "BLE Mesh Relay #2", initialBalance: 2000.00, pin: "4444", avatar: "/assets/veeresh.png", roll: "502" },
-  { vpa: "bhavana@demo", name: "Bhavana K", role: "4G Bridge Gateway", initialBalance: 3000.00, pin: "5555", avatar: "/assets/Bhavana.png", roll: "503" }
+  { vpa: "sairam@demo", name: "Sairam H", role: "Primary Sender (Basement/Offline)", initialBalance: 5000.00, pin: "1111", avatar: `${import.meta.env.BASE_URL}assets/Sairam.png`, roll: "651" },
+  { vpa: "prateek@demo", name: "Prateek S", role: "Merchant / Receiver", initialBalance: 1000.00, pin: "2222", avatar: `${import.meta.env.BASE_URL}assets/prateek.png`, roll: "506" },
+  { vpa: "mahanth@demo", name: "Mahanth H", role: "BLE Mesh Relay #1", initialBalance: 2500.00, pin: "3333", avatar: `${import.meta.env.BASE_URL}assets/Mahanth.png`, roll: "501" },
+  { vpa: "veeresh@demo", name: "Veeresh H", role: "BLE Mesh Relay #2", initialBalance: 2000.00, pin: "4444", avatar: `${import.meta.env.BASE_URL}assets/veeresh.png`, roll: "502" },
+  { vpa: "bhavana@demo", name: "Bhavana K", role: "4G Bridge Gateway", initialBalance: 3000.00, pin: "5555", avatar: `${import.meta.env.BASE_URL}assets/Bhavana.png`, roll: "503" }
 ];
 
 export const virtualDevices = [
@@ -317,7 +317,7 @@ export const teamMembers = [
     name: "Sairam H",
     rollNo: "651",
     role: "Project Lead & Cryptography Architect",
-    image: "/assets/Sairam.png",
+    image: `${import.meta.env.BASE_URL}assets/Sairam.png`,
     initials: "SH",
     linkedin: "https://www.linkedin.com/",
     department: "Computer Science and Engineering (CSE)",
@@ -327,7 +327,7 @@ export const teamMembers = [
     name: "Prateek S",
     rollNo: "506",
     role: "Backend Architect & Cryptographic Systems",
-    image: "/assets/prateek.png",
+    image: `${import.meta.env.BASE_URL}assets/prateek.png`,
     initials: "PS",
     linkedin: "https://www.linkedin.com/",
     department: "Computer Science and Engineering (CSE)",
@@ -337,7 +337,7 @@ export const teamMembers = [
     name: "Mahanth H",
     rollNo: "501",
     role: "Mesh Simulator & Network Routing Engineer",
-    image: "/assets/Mahanth.png",
+    image: `${import.meta.env.BASE_URL}assets/Mahanth.png`,
     initials: "MH",
     linkedin: "https://www.linkedin.com/",
     department: "Computer Science and Engineering (CSE)",
@@ -347,7 +347,7 @@ export const teamMembers = [
     name: "Veeresh H",
     rollNo: "502",
     role: "Security Audit & Threat Modeling Lead",
-    image: "/assets/veeresh.png",
+    image: `${import.meta.env.BASE_URL}assets/veeresh.png`,
     initials: "VH",
     linkedin: "https://www.linkedin.com/",
     department: "Computer Science and Engineering (CSE)",
@@ -357,7 +357,7 @@ export const teamMembers = [
     name: "Bhavana K",
     rollNo: "503",
     role: "Testing & ACID Ledger Verification Specialist",
-    image: "/assets/Bhavana.png",
+    image: `${import.meta.env.BASE_URL}assets/Bhavana.png`,
     initials: "BK",
     linkedin: "https://www.linkedin.com/",
     department: "Computer Science and Engineering (CSE)",
