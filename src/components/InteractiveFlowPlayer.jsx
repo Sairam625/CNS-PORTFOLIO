@@ -37,7 +37,7 @@ export default function InteractiveFlowPlayer() {
   const lastSpokenChapterRef = useRef(-1);
 
   // Chapters of the continuous narrative starring the 5 team members:
-  // 1. Sairam H (651) - Sender in basement
+  // 1. Sairam H (561) - Sender in basement
   // 2. Mahanth H (501) - BLE Mesh Relay 1
   // 3. Veeresh H (502) - BLE Mesh Relay 2
   // 4. Bhavana K (503) - 4G Bridge Gateway

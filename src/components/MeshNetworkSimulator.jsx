@@ -24,7 +24,7 @@ import {
 export default function MeshNetworkSimulator() {
   // Device nodes configuration matching MeshSimulatorService.java & MeshSimulationService.java
   const [nodes, setNodes] = useState([
-    { id: "phone-sairam", name: "Sairam's Phone", type: "Sender (651)", hasInternet: false, x: 70, y: 140, group: "A", packets: [] },
+    { id: "phone-sairam", name: "Sairam's Phone", type: "Sender (561)", hasInternet: false, x: 70, y: 140, group: "A", packets: [] },
     { id: "phone-mahanth", name: "Mahanth's Phone", type: "Hop 1 (501)", hasInternet: false, x: 200, y: 70, group: "A", packets: [] },
     { id: "phone-veeresh", name: "Veeresh's Phone", type: "Hop 2 (502)", hasInternet: false, x: 220, y: 210, group: "A", packets: [] },
     { id: "phone-bhavana", name: "Bhavana's Phone", type: "4G Bridge (503)", hasInternet: true, x: 380, y: 140, group: "A", packets: [] },
